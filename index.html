@@ -4,46 +4,233 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Nuhra — Événements chrétiens près de chez toi</title>
-  <meta name="description" content="Mettons la lumière sur les événements chrétiens près de chez vous. Nuhra arrive bientôt sur l’App Store et Google Play.">
+  <meta name="description" content="Mettons la lumière sur les événements chrétiens près de chez vous. Trouve, inscris-toi et reçois ton billet. Nuhra arrive bientôt sur l’App Store et Google Play.">
+  <link rel="canonical" href="https://nuhra.fr/">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="fr_FR">
+  <meta property="og:site_name" content="Nuhra">
+  <meta property="og:title" content="Nuhra — Événements chrétiens près de chez toi">
+  <meta property="og:description" content="Mettons la lumière sur les événements chrétiens près de chez vous. Bientôt sur l’App Store et Google Play.">
+  <meta property="og:url" content="https://nuhra.fr/">
+  <meta property="og:image" content="https://nuhra.fr/images/og-nuhra.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Nuhra — Événements chrétiens près de chez toi">
+  <meta name="twitter:description" content="Mettons la lumière sur les événements chrétiens près de chez vous.">
+  <meta name="twitter:image" content="https://nuhra.fr/images/og-nuhra.jpg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,700;1,400&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
-  <link rel="icon" href="logo.svg" type="image/svg+xml">
+  <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,600;0,700;1,400&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="icon" href="favicon.ico" sizes="32x32">
+  <link rel="icon" href="favicon-32.png" type="image/png" sizes="32x32">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
   <link rel="stylesheet" href="styles.css">
+  <script>document.documentElement.classList.add("js");</script>
 </head>
 <body>
   <a class="skip" href="#contenu">Aller au contenu</a>
-  <header class="site-header">
-    <div class="wrap">
-      <a class="logo" href="index.html">
+
+  <header class="site-header" id="haut">
+    <div class="header-inner">
+      <a class="brand" href="#haut">
         <img src="logo.svg" alt="Nuhra" width="636" height="225">
       </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="menu" aria-label="Ouvrir le menu">
+        <span></span><span></span>
+      </button>
+      <nav class="site-nav" id="menu" aria-label="Navigation principale">
+        <a href="#decouvrir">Découvrir</a>
+        <a href="#organisateurs">Organisateurs</a>
+        <a href="#contact">Contact</a>
+        <a class="btn btn-header" href="#telecharger">Bientôt disponible</a>
+      </nav>
     </div>
   </header>
 
   <main id="contenu">
-    <section class="hero wrap">
-      <h1>Mettons la lumière sur les événements chrétiens près de chez vous</h1>
+    <section class="hero" id="telecharger">
+      <div class="hero-copy reveal">
+        <p class="eyebrow">Application chrétienne</p>
+        <h1>Mettons la lumière sur les événements chrétiens près de chez vous</h1>
+        <p class="lead">Trouve un concert, une retraite ou une conférence près de chez toi, inscris-toi, et garde ton billet dans ta poche.</p>
+        <div class="stores" aria-label="Bientôt sur les stores">
+          <span class="store" aria-disabled="true">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M16.7 12.6c0-2.3 1.9-3.4 2-3.5-1.1-1.6-2.8-1.8-3.4-1.8-1.4-.2-2.8.9-3.5.9s-1.8-.8-3-.8c-1.5 0-3 .9-3.8 2.3-1.6 2.8-.4 7 1.2 9.3.8 1.1 1.7 2.4 2.9 2.3 1.2 0 1.6-.7 3-.7s1.8.7 3 .7 2-1.1 2.8-2.2c.9-1.3 1.2-2.5 1.2-2.6-.1 0-2.4-.9-2.4-3.9zM14.6 6.3c.6-.8 1.1-1.9.9-3-1 .1-2.1.7-2.8 1.5-.6.7-1.2 1.8-1 2.9 1.1.1 2.2-.6 2.9-1.4z"/></svg>
+            <span><small>Bientôt</small>App Store</span>
+          </span>
+          <span class="store" aria-disabled="true">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4.3 3.2c-.3.3-.5.8-.5 1.4v14.8c0 .6.2 1.1.5 1.4l.1.1 8.3-8.3v-.2L4.4 3.1l-.1.1zm9.4 9.4 2.3-2.3-8.7-5c-.5-.3-1-.3-1.4 0l7.8 7.3zm.8.8-2.2 2.2 2.6 2.6c.5-.3.8-.8.8-1.4v-2.1l-1.2-1.3zm3.3-3.3-2.1 1.2 2.3 2.2 2.1-1.2c.8-.5.8-1.3 0-1.8l-2.3-1.3z"/></svg>
+            <span><small>Bientôt</small>Google Play</span>
+          </span>
+        </div>
+      </div>
+      <div class="hero-visual reveal">
+        <div class="glow" aria-hidden="true"></div>
+        <figure class="phone phone-hero">
+          <img src="images/hero-fiche.jpg" alt="Fiche d’un événement dans l’application Nuhra, avec le bouton S’inscrire" width="780" height="1690">
+        </figure>
+      </div>
     </section>
 
-    <section class="intro wrap">
-      <p>Nuhra t’aide à trouver des événements chrétiens près de chez toi&nbsp;: concerts de louange, retraites, conférences et bien d’autres rendez-vous, partout en France.</p>
-      <p>Tu t’inscris en quelques gestes et tu reçois ton billet, prêt à présenter à l’entrée.</p>
-      <p>Si tu organises, tu publies tes événements et tu gères les inscriptions depuis l’application.</p>
-      <p>Nuhra met en lumière ce qui se passe autour de toi, pour que tu retrouves ta communauté sans chercher au hasard.</p>
+    <section class="section" id="decouvrir">
+      <div class="section-head reveal">
+        <p class="eyebrow">Pour les participants</p>
+        <h2>Tout ce qu’il faut pour vivre l’événement</h2>
+        <p>Nuhra t’accompagne avant, pendant et après, sans complication.</p>
+      </div>
+      <div class="cards">
+        <article class="card reveal">
+          <span class="icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.7" d="M12 21s7-5.4 7-11a7 7 0 1 0-14 0c0 5.6 7 11 7 11z"/><circle cx="12" cy="10" r="2.2" fill="currentColor"/></svg>
+          </span>
+          <h3>Près de chez toi</h3>
+          <p>Trouve des événements autour de toi et filtre par catégorie&nbsp;: concerts, retraites, conférences et plus encore.</p>
+        </article>
+        <article class="card reveal">
+          <span class="icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><rect x="4" y="4" width="7" height="7" rx="1" fill="none" stroke="currentColor" stroke-width="1.7"/><rect x="13" y="4" width="7" height="7" rx="1" fill="none" stroke="currentColor" stroke-width="1.7"/><rect x="4" y="13" width="7" height="7" rx="1" fill="none" stroke="currentColor" stroke-width="1.7"/><path fill="currentColor" d="M14 14h2v2h-2zm4 0h2v2h-2zm-4 4h2v2h-2zm4 0h2v2h-2z"/></svg>
+          </span>
+          <h3>Ton billet, même hors ligne</h3>
+          <p>Inscris-toi en quelques secondes et reçois ton billet avec QR code. Tu le retrouves même sans réseau.</p>
+        </article>
+        <article class="card reveal">
+          <span class="icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="2.4" fill="none" stroke="currentColor" stroke-width="1.7"/><circle cx="16" cy="9" r="2" fill="none" stroke="currentColor" stroke-width="1.7"/><path fill="none" stroke="currentColor" stroke-width="1.7" d="M4.5 18c.4-2.6 2.3-4 4.5-4s4.1 1.4 4.5 4M14 14.2c1.7.2 3.2 1.3 3.6 3.3"/></svg>
+          </span>
+          <h3>Des places pour tes proches</h3>
+          <p>Prends des billets pour ta famille ou tes amis, et arrivez ensemble le jour J.</p>
+        </article>
+        <article class="card reveal">
+          <span class="icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.7" d="M12 20s-6.5-4-6.5-8.2A3.8 3.8 0 0 1 12 8.6a3.8 3.8 0 0 1 6.5 3.2C18.5 16 12 20 12 20z"/></svg>
+          </span>
+          <h3>Rappels et favoris</h3>
+          <p>Garde tes événements préférés sous la main, et reçois un rappel pour ne rien manquer.</p>
+        </article>
+      </div>
     </section>
 
-    <p class="soon wrap">Bientôt sur l’App Store et Google Play</p>
+    <section class="section section-night" id="organisateurs">
+      <div class="section-head reveal">
+        <p class="eyebrow">Pour les organisateurs</p>
+        <h2>Publie, suis, accueille</h2>
+        <p>Un seul outil pour faire vivre ton événement, de l’annonce jusqu’à l’entrée.</p>
+      </div>
+      <div class="cards cards-night">
+        <article class="card reveal">
+          <span class="icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><rect x="4" y="5" width="16" height="15" rx="2" fill="none" stroke="currentColor" stroke-width="1.7"/><path fill="none" stroke="currentColor" stroke-width="1.7" d="M8 3.5v3M16 3.5v3M4 10h16"/></svg>
+          </span>
+          <h3>Plusieurs sessions, plusieurs billets</h3>
+          <p>Publie un événement avec plusieurs sessions et types de billets, selon ce que tu proposes.</p>
+        </article>
+        <article class="card reveal">
+          <span class="icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.7" d="M4 19V9M10 19V5M16 19v-7M22 19H2"/></svg>
+          </span>
+          <h3>Les inscrits en temps réel</h3>
+          <p>Suis les inscriptions au fur et à mesure, et vois qui sera là.</p>
+        </article>
+        <article class="card reveal">
+          <span class="icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.7" d="M4 8V5h3M17 5h3v3M20 16v3h-3M7 19H4v-3"/><path fill="none" stroke="currentColor" stroke-width="1.7" d="M8 12h8"/></svg>
+          </span>
+          <h3>Scan à l’entrée</h3>
+          <p>Donne un code aux scanners&nbsp;: ils contrôlent les billets à l’entrée, sans compte à créer.</p>
+        </article>
+        <article class="card reveal">
+          <span class="icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.7" d="M12 3 5 6v5c0 4.4 2.8 7.6 7 9 4.2-1.4 7-4.6 7-9V6l-7-3z"/><path fill="none" stroke="currentColor" stroke-width="1.7" d="m9 12 2 2 4-4"/></svg>
+          </span>
+          <h3>Compte vérifié</h3>
+          <p>La vérification du compte aide les participants à reconnaître les organisateurs de confiance.</p>
+        </article>
+      </div>
+    </section>
 
-    <p class="contact wrap">Contact&nbsp;: <a href="mailto:contact@nuhra.fr">contact@nuhra.fr</a></p>
+    <section class="section section-shots" id="apercu">
+      <div class="section-head reveal">
+        <p class="eyebrow">L’application</p>
+        <h2>Un aperçu de Nuhra</h2>
+        <p>Explorer, s’inscrire, présenter son billet&nbsp;: tout se fait depuis ton téléphone.</p>
+      </div>
+      <div class="shots">
+        <figure class="shot reveal">
+          <div class="phone">
+            <img src="images/ecran-accueil.jpg" alt="Écran d’accueil Nuhra avec les événements autour de toi" width="750" height="1334" loading="lazy">
+          </div>
+          <figcaption>Autour de toi</figcaption>
+        </figure>
+        <figure class="shot reveal">
+          <div class="phone">
+            <img src="images/ecran-explorer.jpg" alt="Écran Explorer avec la recherche et les catégories" width="780" height="1690" loading="lazy">
+          </div>
+          <figcaption>Explorer</figcaption>
+        </figure>
+        <figure class="shot reveal">
+          <div class="phone">
+            <img src="images/ecran-billet.jpg" alt="Billet Nuhra avec QR code" width="780" height="1690" loading="lazy">
+          </div>
+          <figcaption>Ton billet</figcaption>
+        </figure>
+        <figure class="shot reveal">
+          <div class="phone">
+            <img src="images/ecran-scanner.jpg" alt="Connexion bénévole pour scanner les billets" width="750" height="1334" loading="lazy">
+          </div>
+          <figcaption>Scan à l’entrée</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section" id="pourquoi">
+      <div class="section-head reveal">
+        <p class="eyebrow">Pourquoi Nuhra</p>
+        <h2>Une lumière pour se retrouver</h2>
+      </div>
+      <div class="why">
+        <article class="why-item reveal">
+          <p class="why-kicker">Le nom</p>
+          <h3>«&nbsp;Nuhra&nbsp;» signifie lumière en araméen</h3>
+          <p>Comme une lampe posée sur la table, l’application éclaire ce qui se passe près de chez toi.</p>
+        </article>
+        <article class="why-item reveal">
+          <p class="why-kicker">Ensemble</p>
+          <h3>Toutes les confessions chrétiennes réunies</h3>
+          <p>Catholiques, protestants, orthodoxes, évangéliques&nbsp;: tu trouves les rendez-vous de toute l’Église, au même endroit.</p>
+        </article>
+        <article class="why-item reveal">
+          <p class="why-kicker">Pour toi</p>
+          <h3>Simple et gratuit pour les participants</h3>
+          <p>Tu cherches, tu t’inscris, tu présentes ton billet. Rien de plus, rien à payer.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section section-contact" id="contact">
+      <div class="contact-box reveal">
+        <p class="eyebrow">Contact</p>
+        <h2>Une question&nbsp;? Écris-nous.</h2>
+        <p>Pour l’application, un événement ou le site, nous te répondons à</p>
+        <a class="contact-mail" href="mailto:contact@nuhra.fr">contact@nuhra.fr</a>
+      </div>
+    </section>
   </main>
 
   <footer class="site-footer">
-    <nav class="wrap" aria-label="Informations légales">
-      <a href="mentions-legales.html">Mentions légales</a>
-      <a href="confidentialite.html">Confidentialité</a>
-      <a href="cgu.html">CGU</a>
-    </nav>
+    <div class="footer-inner">
+      <a class="brand brand-footer" href="index.html">
+        <img src="logo.svg" alt="Nuhra" width="636" height="225">
+      </a>
+      <nav aria-label="Informations légales">
+        <a href="mentions-legales.html">Mentions légales</a>
+        <a href="confidentialite.html">Confidentialité</a>
+        <a href="cgu.html">CGU</a>
+      </nav>
+      <p class="copyright">© FLS Caleis</p>
+    </div>
   </footer>
+
+  <script src="main.js" defer></script>
 </body>
 </html>
