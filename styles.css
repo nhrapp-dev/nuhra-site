@@ -440,27 +440,27 @@ h3 {
   text-transform: uppercase;
 }
 
-.section-contact {
-  padding-bottom: 4rem;
-}
-
-.contact-box {
-  padding: 2rem 1.3rem;
-  border-radius: 1.5rem;
-  background:
-    linear-gradient(180deg, rgba(232, 213, 196, 0.45), rgba(255, 254, 249, 0.2)),
-    var(--creme);
-  border: 1px solid var(--sable);
+.verse {
+  max-width: 40rem;
+  margin: 2.6rem auto 0;
+  padding: 0 0.4rem;
   text-align: center;
 }
 
-.contact-mail {
-  display: inline-block;
-  margin-top: 0.9rem;
+.verse p {
+  margin: 0;
   font-family: "Playfair Display", Georgia, serif;
-  font-size: clamp(1.4rem, 5vw, 2rem);
-  font-weight: 700;
-  text-decoration: none;
+  font-style: italic;
+  font-size: clamp(1.15rem, 2.6vw, 1.45rem);
+  line-height: 1.55;
+  color: var(--nuit);
+}
+
+.verse footer {
+  margin-top: 0.9rem;
+  color: var(--nuit-soft);
+  font-style: italic;
+  font-size: 0.95rem;
 }
 
 .site-footer {
