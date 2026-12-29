@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Aide — Nuhra</title>
+  <meta name="description" content="Aide de l’application Nuhra : les réponses aux questions des participants et des organisateurs.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,700;1,400&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="favicon-32.png" type="image/png" sizes="32x32">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    .help-search { position: sticky; top: var(--header-h); z-index: 5; background: var(--creme); padding: .75rem 0 1rem; }
+    .help-search input { width: 100%; box-sizing: border-box; font: inherit; font-size: 1rem; padding: .85rem 1rem; border: 1.5px solid var(--sable-deep); border-radius: var(--radius); background: var(--blanc); color: var(--nuit); }
+    .help-search input:focus { outline: none; border-color: var(--terracotta); }
+    .help-jump { display: flex; gap: .5rem; margin: .75rem 0 0; flex-wrap: wrap; }
+    .help-jump a { padding: .35rem .85rem; border-radius: 999px; background: var(--sable); color: var(--nuit); text-decoration: none; font-size: .95rem; }
+    .faq details { border-bottom: 1px solid var(--sable); padding: .2rem 0; }
+    .faq summary { cursor: pointer; font-weight: 700; padding: .8rem 1.6rem .8rem 0; list-style: none; position: relative; }
+    .faq summary::-webkit-details-marker { display: none; }
+    .faq summary::after { content: "+"; position: absolute; right: .2rem; top: .7rem; color: var(--terracotta); font-size: 1.3rem; }
+    .faq details[open] summary::after { content: "–"; }
+    .faq details p { margin: 0 0 1rem; }
+    .help-empty { display: none; font-style: italic; }
+    .help-more { margin-top: 2.5rem; padding: 1.25rem; border-radius: var(--radius); background: var(--sable); }
+  </style>
+</head>
+<body class="legal-page">
+  <a class="skip" href="#contenu">Aller au contenu</a>
+  <header class="site-header" id="haut">
+    <div class="header-inner">
+      <a class="brand" href="index.html">
+        <img src="logo.svg" alt="Nuhra" width="636" height="225">
+      </a>
+      <nav class="legal-nav" aria-label="Navigation">
+        <a href="index.html">Accueil</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenu" class="legal faq">
+    <h1>Aide</h1>
+    <p class="meta">Les réponses aux questions les plus fréquentes sur Nuhra.</p>
+
+    <div class="help-search">
+      <label for="recherche" class="skip">Rechercher dans l’aide</label>
+      <input id="recherche" type="search" placeholder="Rechercher : billet, scanner, désinscription…" autocomplete="off">
+      <div class="help-jump">
+        <a href="#participants">Participants</a>
+        <a href="#organisateurs">Organisateurs</a>
+      </div>
+    </div>
+    <p class="help-empty" id="aucun">Aucune réponse ne contient ce mot. Essaie un autre mot, ou écris-nous depuis l’app.</p>
+
+    <section id="participants">
+      <h2>Participants</h2>
+      <details><summary>Qui peut utiliser Nuhra ?</summary><p>Toute personne de 15 ans et plus. L’inscription est gratuite.</p></details>
+      <details><summary>Pourquoi Nuhra me demande mon département ?</summary><p>Pour te montrer les événements près de chez toi. Tu peux le changer à tout moment dans ton profil.</p></details>
+      <details><summary>Comment m’inscrire à un événement ?</summary><p>Ouvre l’événement, choisis ta session et ton type de billet, puis valide. Ton billet apparaît dans « Mes événements ».</p></details>
+      <details><summary>Combien de billets puis-je prendre ?</summary><p>Jusqu’à 10 par inscription. Tu peux ajouter le nom de chaque invité.</p></details>
+      <details><summary>Où trouver mon billet ?</summary><p>Dans « Mes événements ». Touche le QR code pour l’afficher en plein écran à l’entrée. Il s’affiche même sans connexion.</p></details>
+      <details><summary>Mon billet n’a pas de QR code, c’est normal ?</summary><p>Oui, certains événements n’en utilisent pas. L’organisateur te cochera présent sur place, avec ton nom.</p></details>
+      <details><summary>Où trouver les infos pratiques (groupe WhatsApp, contact) ?</summary><p>Certains organisateurs ajoutent un petit message avec un lien ou un numéro, visibles seulement une fois inscrit. Tu les retrouves sur ta confirmation et sur ton billet.</p></details>
+      <details><summary>Jusqu’à quand puis-je me désinscrire ?</summary><p>Jusqu’à la date limite choisie par l’organisateur et indiquée sur l’événement. Tu peux annuler billet par billet. Si la désinscription n’est pas possible, contacte l’organisateur depuis la page de l’événement.</p></details>
+      <details><summary>Pourquoi je ne peux plus m’inscrire ?</summary><p>La session est complète, ou elle est déjà terminée. Pour une session complète, active « Me prévenir » : tu seras alerté(e) si une place se libère. La place reste au premier qui s’inscrit.</p></details>
+      <details><summary>Je serai prévenu(e) avant l’événement ?</summary><p>Oui, un rappel t’est envoyé la veille, dans l’app, et sur ton téléphone si tu as autorisé les notifications.</p></details>
+      <details><summary>Que se passe-t-il si l’événement est annulé ou modifié ?</summary><p>Tu reçois une notification, et ton billet est mis à jour.</p></details>
+      <details><summary>Comment suivre un organisateur ?</summary><p>Touche son nom sur un événement : sa page présente l’organisation et tous ses événements. Touche « Suivre » pour le retrouver plus vite.</p></details>
+      <details><summary>Pourquoi Nuhra affiche « Tu vas quitter Nuhra » ?</summary><p>Avant d’ouvrir un lien vers un autre site (réseau social, site web), Nuhra te montre son adresse. Tu choisis ensuite de l’ouvrir ou non.</p></details>
+      <details><summary>Je ne veux plus voir un organisateur.</summary><p>Sur sa page, choisis « Masquer cet organisateur ». Tu peux le réafficher dans ton profil, rubrique « Organisateurs masqués ».</p></details>
+      <details><summary>Comment signaler un événement ou un organisateur ?</summary><p>Avec le lien « Signaler » sur sa page. Chaque signalement est traité sous 24 heures.</p></details>
+      <details><summary>J’ai oublié mon mot de passe.</summary><p>Sur la page de connexion, touche « Mot de passe oublié ». Le code reçu par e-mail est valable une heure.</p></details>
+      <details><summary>Comment supprimer mon compte ?</summary><p>Dans ton profil, rubrique « Supprimer mon compte ». Toutes tes données sont effacées.</p></details>
+    </section>
+
+    <section id="organisateurs">
+      <h2>Organisateurs</h2>
+      <details><summary>Pourquoi faire vérifier mon compte ?</summary><p>Un compte vérifié inspire confiance aux participants. Sans demande de vérification dans les 7 jours après l’inscription, la création et la publication d’événements sont bloquées jusqu’à la demande. Tes événements déjà publiés restent en ligne.</p></details>
+      <details><summary>Comment personnaliser ma page ?</summary><p>Dans ton profil, ouvre ta page publique puis touche « Modifier ma page ». Tu peux ajouter une bannière (1500 × 500 pixels conseillés), un logo (carré, 500 × 500 pixels), une présentation et jusqu’à 3 liens : site web, Instagram, Facebook, TikTok, YouTube ou LinkedIn.</p></details>
+      <details><summary>Pourquoi mon lien est refusé ?</summary><p>Chaque réseau accepte seulement ses propres adresses en https, par exemple instagram.com pour Instagram. C’est une protection contre les faux sites.</p></details>
+      <details><summary>Pourquoi ma localisation n’ouvre pas de carte ?</summary><p>La carte s’ouvre seulement pour une adresse complète : numéro, rue et code postal. Une ville seule, comme « Paris », s’affiche en texte.</p></details>
+      <details><summary>Comment créer un événement sur plusieurs jours ?</summary><p>Crée un seul événement, puis ajoute une session par date (par exemple : préparation, journée principale, départ). Les participants choisissent leur session.</p></details>
+      <details><summary>Je peux enregistrer un événement sans le publier ?</summary><p>Oui, en brouillon. Tu le reprends quand tu veux, puis tu le publies.</p></details>
+      <details><summary>Quelle catégorie choisir ?</summary><p>Touche le « i » à côté de « Catégorie » : il donne des exemples pour chacune des 8 catégories. Par exemple, Solidarité regroupe les maraudes, collectes, missions humanitaires et l’évangélisation.</p></details>
+      <details><summary>Pourquoi je ne peux plus modifier mon événement ?</summary><p>Un événement publié ne se modifie plus dans les 24 heures avant son début, pour ne pas surprendre les inscrits. Vérifie bien tout avant de publier.</p></details>
+      <details><summary>Combien de places puis-je proposer ?</summary><p>Jusqu’à 500 places par événement, toutes sessions et tous types de billets confondus. Pour un plus grand événement, utilise « Besoin de plus de places ? » (comptes vérifiés seulement).</p></details>
+      <details><summary>C’est quoi, les types de billets ?</summary><p>Tu peux proposer plusieurs billets (adulte, enfant, bénévole…), chacun avec son nombre de places, avec ou sans QR code.</p></details>
+      <details><summary>Comment partager un lien WhatsApp ou un numéro seulement avec mes inscrits ?</summary><p>Dans chaque session, remplis « Infos pour les inscrits » : un petit message, puis un lien ou un numéro. Seuls les inscrits à cette session le voient, et tu peux le modifier à tout moment, même dans les 24 heures avant l’événement.</p></details>
+      <details><summary>Comment vérifier les présents le jour J ?</summary><p>Deux façons : scanner le QR code du billet, ou cocher la personne à la main avec « Marquer présent ». Tu peux aussi chercher un inscrit par son nom avec la loupe.</p></details>
+      <details><summary>À partir de quand puis-je scanner ou marquer présent ?</summary><p>Seulement le jour de la session, à partir de minuit, à l’heure du lieu de l’événement.</p></details>
+      <details><summary>Comment confier le scan à un bénévole ?</summary><p>Donne-lui le code scanner de ton événement. Sur la page de connexion, il touche « Connexion scanner » et saisit le code, sans créer de compte. Un code donne accès à toutes les sessions de l’événement.</p></details>
+      <details><summary>Je me suis trompé(e) en marquant quelqu’un présent.</summary><p>Touche « Annuler la présence », le jour même.</p></details>
+      <details><summary>Comment voir mes inscrits ?</summary><p>Dans ton tableau de bord : nombre d’inscrits, places restantes et présents, par session et par type de billet.</p></details>
+      <details><summary>Que se passe-t-il si j’annule mon événement ?</summary><p>Tous les inscrits sont prévenus par notification.</p></details>
+      <details><summary>Que deviennent mes événements annulés ?</summary><p>Ils restent dans « Mes activités », avec l’étiquette « Annulé », dans les filtres « Tous » et « Passé ». Tu gardes ainsi l’historique de tous tes événements.</p></details>
+    </section>
+
+    <div class="help-more">
+      <p><strong>Tu ne trouves pas ta réponse ?</strong><br>Écris-nous depuis l’app : Profil, puis « Nous contacter ».</p>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <a class="brand brand-footer" href="index.html">
+        <img src="logo.svg" alt="Nuhra" width="636" height="225">
+      </a>
+      <nav aria-label="Informations légales">
+        <a href="aide.html">Aide</a>
+        <a href="mentions-legales.html">Mentions légales</a>
+        <a href="confidentialite.html">Confidentialité</a>
+        <a href="cgu.html">CGU</a>
+      </nav>
+      <p class="copyright">© FLS Caleis</p>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      var input = document.getElementById('recherche');
+      var empty = document.getElementById('aucun');
+      var items = Array.prototype.slice.call(document.querySelectorAll('.faq details'));
+      var sections = Array.prototype.slice.call(document.querySelectorAll('.faq section'));
+      function plain(s) { return s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, ''); }
+      input.addEventListener('input', function () {
+        var q = plain(input.value.trim());
+        var shown = 0;
+        items.forEach(function (d) {
+          var match = !q || plain(d.textContent).indexOf(q) !== -1;
+          d.hidden = !match;
+          d.open = !!q && match;
+          if (match) shown++;
+        });
+        sections.forEach(function (s) {
+          s.hidden = !s.querySelector('details:not([hidden])');
+        });
+        empty.style.display = shown === 0 ? 'block' : 'none';
+      });
+    })();
+  </script>
+</body>
+</html>
